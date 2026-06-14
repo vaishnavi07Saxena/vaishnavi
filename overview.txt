@@ -1,0 +1,57 @@
+PROJECT OVERVIEW
+================
+Project Title : NexaPlay - Online Gaming Hub Website Design
+Category      : Web Development
+Budget Bracket: $50 to $100 USD
+
+Client Profile
+--------------
+NexaPlay is a mid-sized indie gaming community platform that hosts browser-based
+casual games, leaderboards, and player profiles. The platform currently has no
+dedicated public-facing website. The team wants a fully designed, multi-page static
+website that serves as the public landing hub for the platform, covering game
+discovery, player registration, and community highlights.
+
+Problem Statement
+-----------------
+NexaPlay has grown its player base through word-of-mouth but has no website to
+onboard new players, showcase featured games, or communicate platform updates. The
+existing internal dashboard is not accessible to the public. The team needs a
+complete static website designed and delivered as coded HTML, CSS, and JavaScript
+files that can be handed to their hosting team without further modification.
+
+Project Goal
+------------
+A web developer is hired to design and build a complete static multi-page website
+for NexaPlay. The website must cover four core pages: a Homepage, a Games Catalogue
+page, a Leaderboard page, and a Player Registration page. All pages must share a
+consistent visual identity, be fully responsive across desktop and mobile screen
+sizes, and meet the technical specifications defined in the brief.
+
+Scope Summary
+-------------
+The developer works entirely from the supplied brand assets and reference materials
+and produces the following outputs:
+
+  Part 1 - Homepage          : One fully coded responsive HTML page
+  Part 2 - Games Catalogue   : One fully coded responsive HTML page with filter UI
+  Part 3 - Leaderboard Page  : One fully coded responsive HTML page with ranking table
+  Part 4 - Player Registration Page : One fully coded responsive HTML page with form
+
+All deliverables are static files. No backend, no server, no database, and no
+live deployment is required.
+
+Audience
+--------
+The primary users of the website are casual gamers aged 16 to 35. The website must
+load fast, look visually engaging, and work correctly on both desktop (1280px wide)
+and mobile (375px wide) screen sizes.
+
+Timeline
+--------
+All deliverable files are due in a single delivery. No staged handoffs.
+
+Budget
+------
+This task falls in the $50 to $100 USD bracket. The scope, number of pages, and
+level of interactivity reflect that bracket.

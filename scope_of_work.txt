@@ -1,0 +1,164 @@
+SCOPE OF WORK
+=============
+Project : NexaPlay - Online Gaming Hub Website Design
+Category: Web Development
+
+This document defines exactly what the developer must deliver and what is excluded.
+
+--------------------------------------------------------------------------------
+PART 1 : HOMEPAGE
+--------------------------------------------------------------------------------
+
+The developer builds one fully coded HTML page named index.html that serves as
+the public-facing homepage of the NexaPlay platform.
+
+Required elements:
+
+  1. Navigation bar.
+     A top navigation bar must be present on the page. It must contain the
+     NexaPlay logo (using the supplied logo asset), and links to the following
+     four sections: Home, Games, Leaderboard, and Register. On mobile screens
+     (375px wide) the navigation links must collapse into a hamburger menu icon
+     that expands when clicked.
+
+  2. Hero section.
+     A full-width hero section must appear below the navigation bar. It must
+     contain a headline, a subheadline, and one call-to-action button labelled
+     "Browse Games" that links to the Games Catalogue page (games.html).
+     The hero section must use the supplied hero background image
+     (nexaplay_hero_background.jpg) as its background.
+
+  3. Featured Games strip.
+     A horizontal strip must display exactly four game cards. Each card must show
+     the game title, genre tag, and a thumbnail image sourced from the supplied
+     game thumbnail assets. The strip must scroll horizontally on mobile screens.
+
+  4. Footer.
+     A footer must be present at the bottom of every page. It must contain the
+     NexaPlay logo, a copyright line reading "NexaPlay 2025. All rights reserved.",
+     and links to the four main pages.
+
+Deliverable for Part 1:
+  File name : index.html
+  Format    : HTML
+
+--------------------------------------------------------------------------------
+PART 2 : GAMES CATALOGUE PAGE
+--------------------------------------------------------------------------------
+
+The developer builds one fully coded HTML page named games.html that lists all
+available games on the platform.
+
+Required elements:
+
+  5. Genre filter bar.
+     A horizontal bar above the game grid must contain filter buttons for the
+     following five genres exactly: Action, Puzzle, Strategy, Sports, and Arcade.
+     Clicking a filter button must show only the game cards matching that genre.
+     A button labelled "All" must reset the filter and show all cards.
+
+  6. Game card grid.
+     The page must display at least eight game cards arranged in a grid. On
+     desktop screens the grid must show four cards per row. On mobile screens
+     the grid must show two cards per row. Each card must contain the game title,
+     genre tag, a short description of no more than 20 words, and a button
+     labelled "Play Now".
+
+Deliverable for Part 2:
+  File name : games.html
+  Format    : HTML
+
+--------------------------------------------------------------------------------
+PART 3 : LEADERBOARD PAGE
+--------------------------------------------------------------------------------
+
+The developer builds one fully coded HTML page named leaderboard.html that displays
+player rankings.
+
+Required elements:
+
+  7. Ranking table.
+     A table must display at least ten player rows. Each row must contain four
+     columns in this exact order: Rank, Player Name, Score, and Country. The table
+     must be sortable by Score column when the Score column header is clicked.
+     The top three rows must be visually distinguished from the rest of the rows
+     using a highlight colour from the NexaPlay colour palette.
+
+  8. Search bar.
+     A search input field must appear above the ranking table. Typing a player
+     name into the field must filter the visible rows in the table to show only
+     rows whose Player Name contains the typed text. The filter must update in
+     real time as the user types.
+
+Deliverable for Part 3:
+  File name : leaderboard.html
+  Format    : HTML
+
+--------------------------------------------------------------------------------
+PART 4 : PLAYER REGISTRATION PAGE
+--------------------------------------------------------------------------------
+
+The developer builds one fully coded HTML page named register.html that allows
+new players to create an account.
+
+Required elements:
+
+  9. Registration form.
+     The page must contain one HTML form. The form must include the following
+     six fields in this order: Username (text input), Email Address (email input),
+     Password (password input), Confirm Password (password input), Date of Birth
+     (date input), and Favourite Genre (dropdown select with the five genre options:
+     Action, Puzzle, Strategy, Sports, Arcade). Each field must have a visible label.
+
+  10. Client-side validation.
+      The form must not submit if any field is empty. The form must not submit if
+      the Password and Confirm Password fields do not match. The form must display
+      a visible inline error message next to each failing field when the user
+      attempts to submit with invalid inputs. Validation must run using JavaScript
+      with no external libraries.
+
+Deliverable for Part 4:
+  File name : register.html
+  Format    : HTML
+
+--------------------------------------------------------------------------------
+SHARED REQUIREMENTS ACROSS ALL PAGES
+--------------------------------------------------------------------------------
+
+  - All four HTML pages must link to one shared stylesheet named style.css.
+  - All four HTML pages must use the NexaPlay colour palette defined in the
+    Assets Document.
+  - All four HTML pages must be responsive and render correctly at 1280px (desktop)
+    and 375px (mobile) viewport widths.
+  - All JavaScript must be written in one shared file named script.js and linked
+    from every page that uses interactive behaviour.
+  - No external CSS frameworks (Bootstrap, Tailwind, or similar) are permitted.
+    All styling must be written in style.css using plain CSS only.
+  - No external JavaScript libraries (jQuery, React, or similar) are permitted.
+    All interactivity must be written in plain JavaScript only.
+
+--------------------------------------------------------------------------------
+OUT OF SCOPE
+--------------------------------------------------------------------------------
+
+The following are explicitly excluded from this project:
+
+  - Any backend server, database, or server-side logic
+  - Any user authentication or session management
+  - Any payment integration or e-commerce functionality
+  - Any external API calls or third-party data feeds
+  - Any deployment to a live hosting environment
+  - Any page not listed above (no blog, no about page, no contact page)
+  - Any CSS framework or JavaScript library
+
+--------------------------------------------------------------------------------
+TOTAL DELIVERABLES SUMMARY
+--------------------------------------------------------------------------------
+
+  Part 1 : index.html
+  Part 2 : games.html
+  Part 3 : leaderboard.html
+  Part 4 : register.html
+  Shared : style.css
+  Shared : script.js
+  Total  : 6 files delivered in a single submission folder
